@@ -1,0 +1,6 @@
+{
+  "name": "Koinot Atlasi",
+  "description": "Yer sayyorasi, Quyosh tizimi, galaktikalar, qora tuynuklar va butun koinot haqida interaktiv 3D va ensiklopedik sayt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
